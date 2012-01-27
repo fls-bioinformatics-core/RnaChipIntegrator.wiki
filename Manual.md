@@ -38,7 +38,7 @@ The following analysis methods are available:
     user-defined cut-off distance (default 130 kb), regardless of whether they
     lie upstream or downstream:
 
-    <img src="rnachipintegrator_nearestTSStoSummit.png" width=500>
+    ![Nearest TSS to Summit](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/raw/master/doc/rnachipintegrator_nearestTSStoSummit.png)
 
     (See the section below on _Input Files_ for an explanation of the
     significance flag for input gene/transcript data.)
@@ -49,7 +49,7 @@ The following analysis methods are available:
     same chromosome; find the genes with the smallest distance from _either
     their TSS or TES_ to the nearest _peak edge_:
 
-    <img src="rnachipintegrator_nearestEdgetoPeak.png" width=500>
+    ![Nearest Transcripts to Peak](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/raw/master/doc/rnachipintegrator_nearestEdgetoPeak.png)
 
     (Note that in this analysis all genes are considered, regardless of
     whether or not they are flagged as "significant".)
@@ -60,7 +60,7 @@ The following analysis methods are available:
     same chromosome; find the genes with the smallest distance from their
     _TSS position_ to the nearest _peak edge_:
 
-    <img src="rnachipintegrator_nearestTSStoPeak.png" width=500>
+    ![Nearest TSS to Peak](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/raw/master/doc/rnachipintegrator_nearestTSStoPeak.png)
 
     (Note that in this analysis all genes are considered, regardless of
     whether or not they are flagged as "significant".)
@@ -77,7 +77,7 @@ The following analysis methods are available:
     lies within a specified "window" around the gene _TSS position_
     (default is 20 kb upstream and downstream from the TSS):
 
-    <img src="rnachipintegrator_nearestTSStoSummit.png" width=500>
+    ![Nearest TSS to Summit](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/raw/master/doc/rnachipintegrator_nearestTSStoSummit.png)
 
     (See the section below on _Input Files_ for an explanation of the
     significance flag for input gene/transcript data.)
