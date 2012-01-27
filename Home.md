@@ -38,6 +38,8 @@ and `end` define the ChIP peaks - these can either be summits (in which case
 Note that different analyses will be selected depending on whether the ChIP peaks
 are defined as summits or regions.
 
+See the [Manual](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/wiki/Manual) page for more detail on the program's operation and the analyses that are run.
+
 Outputs
 -------
 
