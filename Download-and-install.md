@@ -1,3 +1,11 @@
+Downloading RnaChipIntegrator
+-----------------------------
+
+Go to the [downloads page](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/downloads).
+
+Installation
+------------
+
 You can use Python's setuptools to install the RnaChipIntegrator code: download the
 archive (either .tar.gz or .zip), unpack it and then do:
 
