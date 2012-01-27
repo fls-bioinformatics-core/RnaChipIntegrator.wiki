@@ -51,7 +51,7 @@ subdirectory.
 Installation
 ------------
 
-See the `INSTALL` document.
+See (Downloading and Install)[Download and Install].
 
 Examples
 --------
