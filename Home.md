@@ -1,4 +1,4 @@
-RnaChipIntegrator is a utility that performs integrated analyses of RNA-Seq
+**RnaChipIntegrator** is a utility that performs integrated analyses of RNA-Seq
 and ChIP-Seq data, identifying the nearest ChIP peaks to each transcript, and
 vice versa. The individual analyses differ from each other according to the
 criteria that are used to calculate the distances between peaks and transcripts.
