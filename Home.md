@@ -51,7 +51,7 @@ subdirectory.
 Installation
 ------------
 
-See (Download and Install)[https://github.com/fls-bioinformatics-core/RnaChipIntegrator/wiki/Download-and-install].
+See [Download and Install(https://github.com/fls-bioinformatics-core/RnaChipIntegrator/wiki/Download-and-install).
 
 Examples
 --------
