@@ -1,3 +1,6 @@
+Introduction
+------------
+
 **RnaChipIntegrator** is a utility that performs integrated analyses of RNA-Seq
 and ChIP-Seq data, identifying the nearest ChIP peaks to each transcript, and
 vice versa. The individual analyses differ from each other according to the
@@ -40,6 +43,12 @@ are defined as summits or regions.
 
 See the [Manual](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/wiki/Manual) page for more detail on the program's operation and the analyses that are run.
 
+Also running
+
+    RnaChipIntegrator.py -h
+
+will produce a list of options and descriptions of their functions.
+
 Outputs
 -------
 
@@ -70,5 +79,4 @@ This software is licensed under the Artistic License 2.0; see the `LICENSE` docu
 More information
 ----------------
 
-See the `README` document in the `doc` subdirectory for more detailed descriptions of
-each analysis, the available options, and the outputs from the program.
+See the [Manual](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/wiki/Manual) page for more detailed descriptions of each analysis, the available options, and the outputs from the program.
