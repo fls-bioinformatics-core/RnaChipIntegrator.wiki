@@ -79,4 +79,4 @@ This software is licensed under the Artistic License 2.0; see the `LICENSE` docu
 More information
 ----------------
 
-See the [Manual](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/wiki/Manual) page for more detailed descriptions of each analysis, the available options, and the outputs from the program.
+See the [Manual](https://github.com/fls-bioinformatics-core/RnaChipIntegrator/wiki/RnaChipIntegrator: Manual) page for more detailed descriptions of each analysis, the available options, and the outputs from the program.
