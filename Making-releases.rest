@@ -18,7 +18,7 @@ In Local Git Clone
 On GitHub
 ---------
 
-* Make a release using the new ``vX.Y.Z`` tag
+* Make a release using the new ``vX.Y.Z`` tag (use the name ``RnaChipIntegrator-vX.Y.Z``)
 
 Push to PyPI
 ------------
