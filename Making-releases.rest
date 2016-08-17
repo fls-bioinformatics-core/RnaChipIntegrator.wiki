@@ -24,7 +24,8 @@ Push to PyPI
 ------------
 
 * If not already registered: ``python setup.py register -r pypi``
-* Push latest version with ``python setup.py sdist upload -r pypi``
+* Download ``RnaChipIntegrator-vX.Y.Z.tar.gz`` from GitHub and unpack
+* From unpacked directory, push latest version with ``python setup.py sdist upload -r pypi``
 
 See notes in https://github.com/fls-bioinformatics-core/RnaChipIntegrator/issues/20 for more details.
 
